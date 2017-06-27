@@ -13,7 +13,7 @@
   	if(array_key_exists('flux', $_POST) && !empty($_POST['flux'])){
   		$_links = array_unique(
 			array_map('trim', 
-				explode(',', $_POST['flux'])
+				explode(' ', $_POST['flux'])
 			)
 		);
   		
