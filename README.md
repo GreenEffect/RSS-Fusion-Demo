@@ -5,6 +5,11 @@ RSS-Fusion-Démo
 
 Prérequis et installation
 ---------
+ * Récupérer les sources
+```
+$ git clone https://git.framasoft.org/Erase/RSS-Fusion-Demo.git
+```
+ou [télécharger l'archive zip]
  * Vérifier/assigner les droits en écriture au sein du répertoire `/c`
  * Voir le fichier `README.md` de [RSS-Fusion] le paramétrage du module, contenu dans le répertoire `/vendor/RSS-Fusion`
 
@@ -23,5 +28,6 @@ Auteur
 
 [//]: # 
    [RSS-Fusion]: <https://framagit.org/Erase/RSS-Fusion>
+   [télécharger l'archive zip]: <https://framagit.org/Erase/RSS-Fusion-Demo/repository/archive.zip>
    [Creative Commons BY-NC-SA 4.0]: <http://creativecommons.org/licenses/by-nc-sa/4.0/>
    [Un simple développeur paysagiste]: <http://www.green-effect.fr>
