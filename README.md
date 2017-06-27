@@ -1,0 +1,27 @@
+RSS-Fusion-Démo
+----------
+**Exemple d'utilisation de [RSS-Fusion]** à travers un outil permettant de fusionner plusieurs flux RSS/ATOM afin de n'en former qu'un seul, lui même filtré par un ensemble de mots clés conditionnant l'affichage ou non des items.
+
+
+Prérequis et installation
+---------
+ * Vérifier/assigner les droits en écriture au sein du répertoire `/c`
+ * Voir le fichier `README.md` de [RSS-Fusion] le paramétrage du module, contenu dans le répertoire `/vendor/RSS-Fusion`
+
+
+Licence
+-------
+ En dehors des différentes licences spécifiques aux outils utilisés, le reste du code est distribué sous licence [Creative Commons BY-NC-SA 4.0]
+
+
+Auteur
+------
+ * [Un simple développeur paysagiste] :) avec un peu de temps libre et aucune prétention - contact_at_green-effect.fr
+
+
+
+
+[//]: # 
+   [RSS-Fusion]: <https://framagit.org/Erase/RSS-Fusion>
+   [Creative Commons BY-NC-SA 4.0]: <http://creativecommons.org/licenses/by-nc-sa/4.0/>
+   [Un simple développeur paysagiste]: <http://www.green-effect.fr>
