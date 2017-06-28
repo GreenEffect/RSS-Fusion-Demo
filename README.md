@@ -2,6 +2,10 @@ RSS-Fusion-Démo
 ----------
 **Exemple d'utilisation de [RSS-Fusion]** à travers un outil permettant de fusionner plusieurs flux RSS/ATOM afin de n'en former qu'un seul, lui même filtré par un ensemble de mots clés conditionnant l'affichage ou non des items.
 
+Démo en ligne
+----------
+Une **[démo en ligne]** est parfois disponible, selon la sucharge du serveur en mousse qui l'héberge. 
+
 
 Prérequis et installation
 ---------
@@ -31,3 +35,4 @@ Auteur
    [télécharger l'archive zip]: <https://framagit.org/Erase/RSS-Fusion-Demo/repository/archive.zip>
    [Creative Commons BY-NC-SA 4.0]: <http://creativecommons.org/licenses/by-nc-sa/4.0/>
    [Un simple développeur paysagiste]: <http://www.green-effect.fr>
+   [démo en ligne]: <https://rss-fusion.green-effect.fr/>
