@@ -1,23 +1,41 @@
 $(document).ready(function(){
-	$('#submit').click(function(event){	
-		if ( $('#flux').val() != ''){
-			$.ajax({
-				type: 'POST',
-				url: 'generate.php',
-				data: $('#contact_form').serialize(),
-				success: function(data) {
-					if(!data || !data.sucess){
-						show_msg(data.message);
-					}else{
-						$('#rss-lk').html("<br /><br /><a class='btn btn-primary' href='"+data['data'].file+"' target='_blank'>"+data.message+"</a>");
-					}
+	$('#submit').click(function(){	
+		var $this = $(this),
+			$rsslk = $('#rss-lk');
+		var isn = ($('#n').length ? true : false);
 
-					$('html, body').scrollTo( $('#rss-lk'), 'fast' );
-				},
-				error: function(){
-					show_msg("Impossible de réaliser le traitement distant.");
-				}
-			});
+		if( $('#flux').val() != ''){
+			$this.attr('disabled', 'disabled');
+			$('html, body').scrollTo($rsslk, 'fast');
+			$rsslk.html("<span class='ajax-loader'></span><span class=''>Génération en cours</span>");
+
+			setTimeout(function(){
+				$.ajax({
+					type: 'POST',
+					url: 'generate.php',
+					data: $('#contact_form').serialize(),
+					success: function(data) {
+						$this.removeAttr('disabled');
+						if(!data || !data.sucess){
+							$rsslk.empty();
+							show_msg(data.message);
+						}else{
+							$rsslk.html("<br /><br /><a class='btn btn-primary' id='n' href='"+data['data'].file+"' target='_blank'>"+data.message+"</a>");
+							if(isn){
+								$('#n').html(
+									$('#n').text().replace('le lien RSS', 'le NOUVEAU lien RSS')
+								)
+							}
+						}
+
+						
+					},
+					error: function(){
+						show_msg("Impossible de réaliser le traitement distant.");
+					}
+				});
+			}, 1000);		
+			
 		} else {
 			show_msg("Merci de renseigner au moins une URL de flux RSS");
 		}
