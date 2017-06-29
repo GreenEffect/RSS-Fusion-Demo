@@ -11,8 +11,8 @@
 	}
 
 	$headers = apache_request_headers();
-	if(array_key_exists('CsrfToken', $headers) && isset($headers['CsrfToken'])){
-	    if ($headers['CsrfToken'] !== $_SESSION['csrf_token']) {
+	if(!array_key_exists('t', $_POST) || !empty($_POST['t'])){
+		if ($_POST['t'] !== $_SESSION['csrf_token']) {
 	        //~ Wrong token
 	        $_d['sucess'] 	= false;
 			$_d['message'] 	= "Problème lors de la vérification du token";
