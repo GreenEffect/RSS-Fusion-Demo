@@ -1,4 +1,34 @@
 <?php
+	//~ Ajax only
+	if(!array_key_exists('isAjax', $_POST) || $_POST['isAjax'] !== "true"){
+		exit('No ajax');
+	}
+
+	//~ Check token
+	session_start();
+	if(empty($_SESSION['csrf_token'])){
+	    $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
+	}
+
+	$headers = apache_request_headers();
+	if(array_key_exists('CsrfToken', $headers) && isset($headers['CsrfToken'])){
+	    if ($headers['CsrfToken'] !== $_SESSION['csrf_token']) {
+	        //~ Wrong token
+	        $_d['sucess'] 	= false;
+			$_d['message'] 	= "Problème lors de la vérification du token";
+		    header('Content-type: text/json');
+			echo json_encode($_d);
+			exit;
+	    }
+	}else {
+		//~ No token
+	    $_d['sucess'] 	= false;
+		$_d['message'] 	= "Problème de token";
+	    header('Content-type: text/json');
+		echo json_encode($_d);
+		exit;
+	}
+
 	//~ Include RSS Fusion
 	require_once 'vendor/RSS-Fusion/index.php';
   	
@@ -49,7 +79,6 @@
 				'_badWords'  =>	\Config::get('_badWords')
   			));
 
-  			session_start();
   			$conf_name = str_replace('.', '', uniqid(rand(), true));
   			
   			$path = TL_ROOT . '/../../c/';

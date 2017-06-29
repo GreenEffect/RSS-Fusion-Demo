@@ -1,12 +1,19 @@
+<?php 
+	//~ Generate token
+	session_start();
+	if(empty($_SESSION['csrf_token'])) {
+	    $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
+	}
+?>
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
-
 <head>
 	<title>RSS-Fusion - Démo</title>
 	<!--[if IE]><meta http-equiv="X-UA-Compatible" content="chrome=1"><![endif]-->
 	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 	<meta name="format-detection" content="telephone=no"/>
 	<meta name="viewport" content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width" />
+	<meta name="csrf-token" content="<?= $_SESSION['csrf_token'] ?>">
 	<link rel="dns-prefetch" href="http://fonts.googleapis.com/">
 	<link rel="dns-prefetch" href="http://ajax.googleapis.com/">
 	<link rel="dns-prefetch" href="http://html5shim.googlecode.com/">

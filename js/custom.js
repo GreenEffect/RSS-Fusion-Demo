@@ -14,7 +14,10 @@ $(document).ready(function(){
 				$.ajax({
 					type: 'POST',
 					url: 'generate.php',
-					data: $('#contact_form').serialize(),
+					data: $('#contact_form').serialize()+'&isAjax=true',
+					headers : {
+				        'CsrfToken': $('meta[name="csrf-token"]').attr('content')
+				    },
 					success: function(data) {
 						$this.removeAttr('disabled');
 						if(!data || !data.sucess){
