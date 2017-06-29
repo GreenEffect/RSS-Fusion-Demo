@@ -1,4 +1,4 @@
-RSS-Fusion-Démo
+RSS-Fusion-Démo (v0.6)
 ----------
 **Exemple d'utilisation de [RSS-Fusion]** à travers un outil permettant de fusionner plusieurs flux RSS/ATOM afin de n'en former qu'un seul, lui même filtré par un ensemble de mots clés conditionnant l'affichage ou non des items.
 

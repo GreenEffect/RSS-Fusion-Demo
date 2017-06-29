@@ -25,6 +25,9 @@ body:after {
 .clear {
   clear: both;
 }
+.small{
+  font-size: 75%;
+}
 .tright{text-align: right;}
 .tleft{text-align: left;}
 a, a:visited, a:active {

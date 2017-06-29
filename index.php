@@ -108,12 +108,13 @@
 <div class="sectionblue">
 	<footer id="footer">
 		<div class="wrapper">
-			
 				Outil réalisé à partir de <a href="https://framagit.org/Erase/RSS-Fusion" target="_blank" title="RSS-Fusion sur Framagit">RSS-Fusion</a>
 				&nbsp; &nbsp;| &nbsp; &nbsp; 
 				Réalisé par <a href="http://www.green-effect.Fr" target="_blank" title="Green Effect">un développeur paysagiste</a> sous licence BY-NC-SA 4.0
 				&nbsp; &nbsp;| &nbsp; &nbsp; 
 				Sources disponibles sur <a href="https://framagit.org/Erase/RSS-Fusion-Demo" target="_blank" title="RSS-Fusion-Démo sur Framagit">Framagit</a>
+				&nbsp; &nbsp;| &nbsp; &nbsp; 
+				<span class="small">version 0.6</span>
 		</div>
 	</footer>
 </div>
