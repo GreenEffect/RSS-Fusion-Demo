@@ -2,23 +2,30 @@
 	//~ Include RSS Fusion
 	require_once 'vendor/RSS-Fusion/index.php';
 
+	//~ Check if conf file exist
 	if(!array_key_exists('c', $_GET) 
 		OR !isset($_GET['c'])
 			OR !file_exists(TL_ROOT . '/../../c/'.$_GET['c'])){
 		exit;
 	}
 
-	$oConf = json_decode(file_get_contents(TL_ROOT . '/../../c/'.$_GET['c']));
+	$conf = TL_ROOT . '/../../c/'.$_GET['c'];
 
-	
+	//~ Update file date (file is deleted if is not updated every 3 weeks)
+	touch($conf);
+
+	//~ Open conf
+	$oConf = json_decode(file_get_contents($conf));
 
 	if($oConf && gettype($oConf) == 'object'){
 		$_links = $oConf->flux;
 
+		//~ Set config
 		\Config::set('where', $oConf->where);
 		\Config::set('_starWords', $oConf->_starWords);
 		\Config::set('_badWords', $oConf->_badWords);
 
+		//~ Load feeds
 		$oFeeds = new FeedReader($_links);
 		
 		if(!is_null($oFeeds->objParseFeed)){
@@ -30,6 +37,7 @@
   					//~ Delete duplicate item by link
   					array_push($_c, $item['link']);
 
+  					//~ Keywords filter
   					if((count(Config::get('_starWords')) && $item['show'] == 'star') 
   						OR (!count(Config::get('_starWords')) && $item['show'] == 'show')){
   						array_push($_items, $item);
@@ -38,6 +46,7 @@
   			}
 		}
 
+		//~ Generate RSS
 		$rssfeed = '<?xml version="1.0" encoding="UTF-8"?>';
 	   		$rssfeed .= '<rss version="2.0">';
 	    		$rssfeed .= '<channel>';
@@ -65,6 +74,8 @@
 	    		$rssfeed .= '</channel>';
     		$rssfeed .= '</rss>';
 
+
+    	//~ Return RSS content
     	header('Content-type: application/xml');
 		echo $rssfeed;
 	}

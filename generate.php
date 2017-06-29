@@ -52,7 +52,8 @@
   			session_start();
   			$conf_name = str_replace('.', '', uniqid(rand(), true));
   			
-  			if(file_put_contents(TL_ROOT . '/../../c/'.$conf_name, $conf_storage)){
+  			$path = TL_ROOT . '/../../c/';
+  			if(file_put_contents($path.$conf_name, $conf_storage)){
   				//~ Generate link to return
   				$_d['sucess'] 	= true;
   				$_d['message'] 	= "Voici le lien RSS relatif à votre configuration";
@@ -60,6 +61,21 @@
   					'file'	=>	'./flux.php?c='.$conf_name,
   					'_'		=>	$_POST
   				);
+
+  				//~ Delete old file conf  
+			    if ($handle = opendir($path)){  
+			        //~ Loop through the directory  
+			        while (false !== ($file = readdir($handle))){  
+			            //~ Check the file we're doing is actually a file  
+			            if (is_file($path.$file) && $file !== 'index.php' && $file !== '.gitignore'){  
+			                //~ Check if the file is older than 3 week old  
+			                if (filemtime($path.$file) < (time() - (3 * 7 * 24 * 60 * 60))){  //~ 3 weeks
+			                    //~ Do the deletion  
+			                    unlink($path.$file);  
+			                }  
+			            }  
+			        }  
+			    }  
 
   			}else{
   				//~ Error
