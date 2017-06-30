@@ -10,7 +10,6 @@
 	    $_SESSION['csrf_token'] = uniqid(mt_rand(), true);
 	}
 
-	$headers = apache_request_headers();
 	if(!array_key_exists('t', $_POST) || !empty($_POST['t'])){
 		if ($_POST['t'] !== $_SESSION['csrf_token']) {
 	        //~ Wrong token
