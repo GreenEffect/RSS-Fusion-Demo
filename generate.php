@@ -97,8 +97,8 @@
 			        while (false !== ($file = readdir($handle))){  
 			            //~ Check the file we're doing is actually a file  
 			            if (is_file($path.$file) && $file !== 'index.php' && $file !== '.gitignore'){  
-			                //~ Check if the file is older than 3 week old  
-			                if (filemtime($path.$file) < (time() - (3 * 7 * 24 * 60 * 60))){  //~ 3 weeks
+			                //~ Check if the file is older than 30 days old  
+			                if (filemtime($path.$file) < (time() - (30 * 24 * 60 * 60))){  //~ 3 days
 			                    //~ Do the deletion  
 			                    unlink($path.$file);  
 			                }  

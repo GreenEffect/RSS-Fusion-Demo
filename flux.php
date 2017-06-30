@@ -11,7 +11,7 @@
 
 	$conf = TL_ROOT . '/../../c/'.$_GET['c'];
 
-	//~ Update file date (file is deleted if is not updated every 3 weeks)
+	//~ Update file date (file is deleted if is not updated every 30 days)
 	touch($conf);
 
 	//~ Open conf
