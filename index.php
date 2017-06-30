@@ -64,7 +64,7 @@
 				<label for="flux">URL des flux RSS à fusionner(*)</label>
 				<textarea id="flux" name="flux"></textarea>
 				<span class="note">
-					(*) Séparer chaque lien par un espace. Exemple : http://flux1.rss.com http://flux2.rss.com
+					(*) Un lien par ligne
 				</span>
 			</fieldset>
 			

@@ -43,7 +43,7 @@
   	if(array_key_exists('flux', $_POST) && !empty($_POST['flux'])){
   		$_links = array_unique(
 			array_map('trim', 
-				explode(' ', $_POST['flux'])
+				preg_split( '/\r\n|\r|\n/', $_POST['flux'])
 			)
 		);
   		
