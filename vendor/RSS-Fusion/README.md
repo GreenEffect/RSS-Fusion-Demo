@@ -10,7 +10,7 @@ RSS-Fusion
 
 Par défaut
 ----------
- * Système de mise en cache des flux (durée = 1h)
+ * Système de mise en cache des flux (durée par défaut = 1h)
  * Données triées par date/heure décroissante
  * Possibilité de spécifier des mots clés ("star and bad words")
 
