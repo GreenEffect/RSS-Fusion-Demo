@@ -1,4 +1,7 @@
-<?php 
+<?php
+	//~ Include RSS Fusion
+	require_once 'vendor/RSS-Fusion/index.php';
+
 	//~ Generate token
 	session_start();
 	if(empty($_SESSION['csrf_token'])) {
@@ -61,11 +64,8 @@
 	<div class="contact-form shadow" id="form">
 		<form id="contact_form" method="POST" action="" accept-charset="UTF-8">
 			<fieldset class="full-form">
-				<label for="flux">URL des flux RSS à fusionner(*)</label>
+				<label for="flux">URL des flux RSS à fusionner (un lien par ligne)</label>
 				<textarea id="flux" name="flux"></textarea>
-				<span class="note">
-					(*) Un lien par ligne
-				</span>
 			</fieldset>
 			
             <div class="clear"></div>
@@ -121,6 +121,11 @@
 	<script src="js/jquery.min.js" type="text/javascript"></script>
 	<script src="js/modernizr.custom.js" type="text/javascript"></script>
 	<script src="js/jquery.scrollTo-1.4.3.1.js" type="text/javascript"></script>
+	<?php if(\Config::get('displayErrors')) : ?>
+		<script>
+			var debugShow = true;
+		</script>
+	<?php endif;?>
 	<script src="js/custom.js" type="text/javascript"></script>
 </body>
 </html>

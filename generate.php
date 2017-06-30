@@ -7,7 +7,7 @@
 	//~ Check token
 	session_start();
 	if(empty($_SESSION['csrf_token'])){
-	    $_SESSION['csrf_token'] = uniqid(rand(), true);
+	    $_SESSION['csrf_token'] = uniqid(mt_rand(), true);
 	}
 
 	$headers = apache_request_headers();
@@ -79,7 +79,7 @@
 				'_badWords'  =>	\Config::get('_badWords')
   			));
 
-  			$conf_name = str_replace('.', '', uniqid(rand(), true));
+  			$conf_name = str_replace('.', '', uniqid(mt_rand(), true));
   			
   			$path = TL_ROOT . '/../../c/';
   			if(file_put_contents($path.$conf_name, $conf_storage)){
