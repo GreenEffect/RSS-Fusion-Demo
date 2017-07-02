@@ -72,6 +72,9 @@
   		if(!is_null($oFeeds->objParseFeed)){
   			//~ Set <link> RSS
   			$rss_link = ($_SERVER['SSL'] ? 'https://' : 'http://') . $_SERVER['HTTP_HOST'] . dirname($_SERVER['PHP_SELF']);
+  			if(array_key_exists('link', $_POST) && !empty($_POST['link'])){
+  				$rss_link = htmlspecialchars($_POST['link'], ENT_QUOTES, 	Config::get('characterSet'));
+  			}
 
   			//~ Set <title> RSS
   			$rss_title = "";

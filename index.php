@@ -54,63 +54,69 @@
 </header>
 
 <div class="sectionorange">
-<section id="xmlœ">
-	<div class="separator"> 
-		<div class="line"></div>
-		<h2>Créer un flux personnalisé</h2>
-		<div class="line"></div>
-	</div>
-	<div class="clear"></div>
-	<div class="xml-form shadow" id="form">
-		<form id="xml_form" method="POST" action="" accept-charset="UTF-8">
-			<fieldset class="full-form">
-				<label for="flux">URL des flux RSS à fusionner (un lien par ligne)</label>
-				<textarea id="flux" name="flux"></textarea>
-			</fieldset>
-			
-            <div class="clear"></div>
-        	<div class="bottom-shadow"></div>
-			<div class="no-shadow hidden"></div>
-			<div class="clear"></div>
-        	<fieldset id="question" class="full-form">
-        		<span>Je désire </span>
-            	<select name="filter" id="filter">
-					<option value="show">afficher</option>
-					<option value="hide">masquer</option>
-				</select>
-				<span>les items contenant le(s) mot(s) clés (séparer chaque mot clé par une virgule) : </span>
-				<input type="text" name="words" value="" id="words">
-				<span>en effectuant ma recherche sur</span>
-				<select name="where" id="where">
-					<option value="title">le titre</option>
-					<option value="description">la description</option>
-					<option value="all">le titre et la description</option>
-				</select>
-			</fieldset>
-			<div class="clear"></div>
-        	<div class="bottom-shadow"></div>
-			<div class="no-shadow hidden"></div>
-			<div class="clear"></div>
-			<fieldset>
-				<label for="titre">Titre du flux général</label>
-				<input type="text" name="titre" value="" id="titre">
-			</fieldset>
-			<fieldset>
-				<label for="desc">Description du flux général</label>
-				<input type="text" name="desc" value="" id="desc">
-			</fieldset>
-			
-            <div class="clear"></div>
-            <fieldset class="fsubmit full-form">
-            	<div id="ajax-message"></div>
-            	<div class="clear"></div>
-				<input id="submit" type="button" class="btn btn-success btn-submit" value="Générer !">
+	<section id="xmlœ">
+		<div class="separator"> 
+			<div class="line"></div>
+			<h2>Créer un flux personnalisé</h2>
+			<div class="line"></div>
+		</div>
+		<div class="clear"></div>
+		<div class="xml-form shadow" id="form">
+			<form id="xml_form" method="POST" action="" accept-charset="UTF-8">
+				<fieldset class="full-form">
+					<label for="flux">URL des flux RSS à fusionner (un lien par ligne)</label>
+					<textarea id="flux" name="flux"></textarea>
+				</fieldset>
+				
+	            <div class="clear"></div>
+	        	<div class="bottom-shadow"></div>
+				<div class="no-shadow hidden"></div>
 				<div class="clear"></div>
-				<div id="rss-lk"></div>
-			</fieldset>
-		</form>
-	</div>
-</section>
+				
+	        	<fieldset id="question" class="full-form">
+	        		<h3>Options des items</h3>
+	        		<span>Je désire </span>
+	            	<select name="filter" id="filter">
+						<option value="show">afficher</option>
+						<option value="hide">masquer</option>
+					</select>
+					<span>les items contenant le(s) mot(s) clés (séparer chaque mot clé par une virgule) : </span>
+					<input type="text" name="words" value="" id="words">
+					<span>en effectuant ma recherche sur</span>
+					<select name="where" id="where">
+						<option value="title">le titre</option>
+						<option value="description">la description</option>
+						<option value="all">le titre et la description</option>
+					</select>
+				</fieldset>
+				<div class="clear"></div>
+	        	<div class="bottom-shadow"></div>
+				<div class="no-shadow hidden"></div>
+				<div class="clear"></div>
+				<h3>Options du flux généré</h3>
+				<fieldset>
+					<label for="titre">Titre du flux général</label>
+					<input type="text" name="titre" value="Flux personnalisé RSS Fusion" id="titre">
+				</fieldset>
+				<fieldset>
+					<label for="desc">Description du flux général</label>
+					<input type="text" name="desc" value="Flux généré avec RSS Fusion" id="desc">
+				</fieldset>
+				<fieldset class="full-form">
+					<label for="link">URL flux général</label>
+					<input type="text" name="link" value="<?php echo ($_SERVER['SSL'] ? 'https://' : 'http://') . $_SERVER['HTTP_HOST'] . dirname($_SERVER['PHP_SELF']);?>" id="link">
+				</fieldset>
+	            <div class="clear"></div>
+	            <fieldset class="fsubmit full-form">
+	            	<div id="ajax-message"></div>
+	            	<div class="clear"></div>
+					<input id="submit" type="button" class="btn btn-success btn-submit" value="Générer !">
+					<div class="clear"></div>
+					<div id="rss-lk"></div>
+				</fieldset>
+			</form>
+		</div>
+	</section>
 </div>
 <div class="sectionblue">
 	<footer id="footer">

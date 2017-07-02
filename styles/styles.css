@@ -500,6 +500,22 @@ section article a {
   margin-left: 5%;
   display:block;
 }
+
+.xml-form h3{
+  font-size: 42px;
+  font-family: 'Source Sans Pro', sans-serif;
+  font-weight: 200;
+  color: #323232;
+  display: inline;
+  width: 80.35714285714286%;
+  margin: 0 1.488095238095238%;
+  display: block;
+  float: none;
+  margin: 20px auto;
+  line-height: 52px;
+  text-align: center;
+}
+
 .xml-form fieldset.full-form {
   width: 94%;
   float: left;
