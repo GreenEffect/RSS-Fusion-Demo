@@ -1,4 +1,4 @@
-RSS-Fusion-Démo (version 0.6.2)
+RSS-Fusion-Démo (version 0.6.3)
 ----------
 **Exemple d'utilisation de [RSS-Fusion]** à travers un outil permettant de fusionner plusieurs flux RSS/ATOM afin de n'en former qu'un seul, lui même filtré par un ensemble de mots clés conditionnant l'affichage ou non des items.
 
@@ -27,6 +27,10 @@ Auteur
 ------
  * [Un simple développeur paysagiste] :) avec un peu de temps libre et aucune prétention - contact_at_green-effect.fr
 
+Et les copains
+
+ * Sur une idée de [Liandri]
+ * Avec le soutien et des morceaux de code (tel que [goofi]) de [Bronco]
 
 
 
@@ -36,3 +40,6 @@ Auteur
    [Creative Commons BY-NC-SA 4.0]: <http://creativecommons.org/licenses/by-nc-sa/4.0/>
    [Un simple développeur paysagiste]: <http://www.green-effect.fr>
    [démo en ligne]: <https://rss-fusion.green-effect.fr/>
+   [Liandi]: <https://libox.fr/>
+   [goofi]: <https://github.com/broncowdd/goofi>
+   [Bronco]: <http://warriordudimanche.net/>
