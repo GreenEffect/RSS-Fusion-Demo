@@ -40,6 +40,6 @@ Et les copains
    [Creative Commons BY-NC-SA 4.0]: <http://creativecommons.org/licenses/by-nc-sa/4.0/>
    [Un simple développeur paysagiste]: <http://www.green-effect.fr>
    [démo en ligne]: <https://rss-fusion.green-effect.fr/>
-   [Liandi]: <https://libox.fr/>
+   [Liandri]: <https://libox.fr/>
    [goofi]: <https://github.com/broncowdd/goofi>
    [Bronco]: <http://warriordudimanche.net/>
