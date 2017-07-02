@@ -18,14 +18,14 @@
 	<meta name="viewport" content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width" />
 	<meta name="csrf-token" content="<?= $_SESSION['csrf_token'] ?>">
 	<link rel="dns-prefetch" href="http://fonts.googleapis.com/">
-	<link rel="dns-prefetch" href="http://ajax.googleapis.com/">
+	<link rel="dns-prefetch" href="http://ajax.googleapis.com/"> 
 	<link rel="dns-prefetch" href="http://html5shim.googlecode.com/">
 	<link rel="shortcut icon" href="img/favicon.ico">
 	<link rel="apple-touch-icon" href="img/apple-touch-icon-57x57-precomposed.png">
 	<link rel="apple-touch-icon" sizes="72x72" href="img/apple-touch-icon-72x72-ipad.png">
 	<link rel="apple-touch-icon" sizes="114x114" href="img/apple-touch-icon-114x114-retina.png">
 	<link rel="apple-touch-icon" sizes="144x144" href="img/apple-touch-icon-144x144-retina.png">
-	<link rel="stylesheet" type="text/css" href="vendor/goofi/goofi.php?family=Source+Sans+Pro:200,400,700,400italic">
+	<link rel="stylesheet" type="text/css" href="vendor/goofi-bronco/goofi.php?family=Source+Sans+Pro:200,400,700,400italic">
 	<link rel="stylesheet" type="text/css" href="styles/reset.css">
 	<link rel="stylesheet" type="text/css" href="styles/styles.css">
 	<link rel="stylesheet" type="text/css" href="styles/font-awesome.css">
