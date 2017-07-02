@@ -14,7 +14,7 @@ $(document).ready(function(){
 				$.ajax({
 					type: 'POST',
 					url: 'generate.php',
-					data: $('#contact_form').serialize()+'&isAjax=true&t='+$('meta[name="csrf-token"]').attr('content'),
+					data: $('#xml_form').serialize()+'&isAjax=true&t='+$('meta[name="csrf-token"]').attr('content'),
 					headers : {
 				        'CsrfToken': $('meta[name="csrf-token"]').attr('content')
 				    },

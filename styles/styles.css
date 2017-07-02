@@ -461,7 +461,7 @@ section article a {
 
 .sectionh3 { font-size:20px; margin-top:40px; margin-bottom:20px;}
 
-.contact-form {
+.xml-form {
   width: 86.8%;
   background: #fdfdf7;
   margin: 0 auto;
@@ -487,27 +487,27 @@ section article a {
 	display:none;
 }
 
-.contact-form:before, .contact-form:after {
+.xml-form:before, .xml-form:after {
   content: "";
   display: table;
 }
-.contact-form:after {
+.xml-form:after {
   clear: both;
 }
-.contact-form fieldset {
+.xml-form fieldset {
   width: 42%;
   float: left;
   margin-left: 5%;
   display:block;
 }
-.contact-form fieldset.full-form {
+.xml-form fieldset.full-form {
   width: 94%;
   float: left;
   margin-left: 3%;
   margin-right: 3%;
   display:block;
 }
-.contact-form fieldset label {
+.xml-form fieldset label {
   font-family: 'Source Sans Pro', sans-serif;
   font-size: 16px;
   color: #323232;
@@ -516,7 +516,7 @@ section article a {
   width: 97%;
   text-align: left;
 }
-.contact-form fieldset span {
+.xml-form fieldset span {
   font-family: 'Source Sans Pro', sans-serif;
   font-size: 14px;
   color: #323232;
@@ -525,8 +525,8 @@ section article a {
   width: 97%;
 }
 
-.contact-form fieldset input,
-.contact-form fieldset select {
+.xml-form fieldset input,
+.xml-form fieldset select {
   font-size: 18px;
   color: #323232;
   border-color: #bdbcbd;
@@ -537,7 +537,7 @@ section article a {
   height: 38px;
   text-indent: 10px;
 }
-.contact-form fieldset textarea {
+.xml-form fieldset textarea {
   font-size: 18px;
   line-height: 24px;
   color: #323232;
@@ -552,8 +552,8 @@ section article a {
   height: 195px;
 }
 
-.contact-form fieldset input[type="submit"],
-.contact-form fieldset a.link {
+.xml-form fieldset input[type="submit"],
+.xml-form fieldset a.link {
   border-style: solid;
   border-width: 1px;
   border-color: #ffcf47;
@@ -578,8 +578,8 @@ section article a {
   margin-top: 32px;
   cursor: pointer;
 }
-.contact-form fieldset input[type="submit"]:hover,
-.contact-form fieldset a.link:hover {
+.xml-form fieldset input[type="submit"]:hover,
+.xml-form fieldset a.link:hover {
   background-image: -moz-linear-gradient(-6% -174% -90deg, #ffc533 0%, #ffc533 100%);
   background-image: -webkit-gradient(linear, -6% -174%, -6% -49%, color-stop(0, #ffc533), color-stop(1, #ffc533));
   background-image: -webkit-linear-gradient(-90deg, #ffc533 0%, #ffc533 100%);
@@ -588,7 +588,7 @@ section article a {
   background-image: linear-gradient(-90deg, #ffc533 0%, #ffc533 100%);
 }
 
-.contact-form  #question span{
+.xml-form  #question span{
   font-family: 'Source Sans Pro', sans-serif;
   font-size: 16px;
   color: #323232;
@@ -738,8 +738,8 @@ section article a {
     width: 13.690476190476192%;
     margin: 0 1.488095238095238%;
   }
-  .contact-form fieldset input[type="submit"],
-  .contact-form fieldset a.link{
+  .xml-form fieldset input[type="submit"],
+  .xml-form fieldset a.link{
 	width:45%;
   }
   #ajax-message{
@@ -832,7 +832,7 @@ section article a {
   .grid3 .col:nth-of-type(3){
 	margin-bottom:0;
   }
-  .contact-form {
+  .xml-form {
     padding: 15px 10px 40px;
   }
   #form h1 {
@@ -850,8 +850,8 @@ section article a {
 	margin-left:0;
 	}
 
-  .contact-form fieldset input[type="submit"],
-  .contact-form fieldset a.link {
+  .xml-form fieldset input[type="submit"],
+  .xml-form fieldset a.link {
   width: 100%;
   float: left;
 

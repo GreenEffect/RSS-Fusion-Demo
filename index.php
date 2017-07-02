@@ -54,15 +54,15 @@
 </header>
 
 <div class="sectionorange">
-<section id="contact">
+<section id="xmlœ">
 	<div class="separator"> 
 		<div class="line"></div>
 		<h2>Créer un flux personnalisé</h2>
 		<div class="line"></div>
 	</div>
 	<div class="clear"></div>
-	<div class="contact-form shadow" id="form">
-		<form id="contact_form" method="POST" action="" accept-charset="UTF-8">
+	<div class="xml-form shadow" id="form">
+		<form id="xml_form" method="POST" action="" accept-charset="UTF-8">
 			<fieldset class="full-form">
 				<label for="flux">URL des flux RSS à fusionner (un lien par ligne)</label>
 				<textarea id="flux" name="flux"></textarea>
@@ -78,7 +78,7 @@
 					<option value="show">afficher</option>
 					<option value="hide">masquer</option>
 				</select>
-				<span>les items contenant le(s) mot(s) clés (*) : </span>
+				<span>les items contenant le(s) mot(s) clés (séparer chaque mot clé par une virgule) : </span>
 				<input type="text" name="words" value="" id="words">
 				<span>en effectuant ma recherche sur</span>
 				<select name="where" id="where">
@@ -86,12 +86,20 @@
 					<option value="description">la description</option>
 					<option value="all">le titre et la description</option>
 				</select>
-				<br />
-				<span class="note tright">
-					(*) Séparer chaque mot clé par une virgule. Exemple : motclé1, mot clé 2
-				</span>
 			</fieldset>
-				
+			<div class="clear"></div>
+        	<div class="bottom-shadow"></div>
+			<div class="no-shadow hidden"></div>
+			<div class="clear"></div>
+			<fieldset>
+				<label for="titre">Titre du flux général</label>
+				<input type="text" name="titre" value="" id="titre">
+			</fieldset>
+			<fieldset>
+				<label for="desc">Description du flux général</label>
+				<input type="text" name="desc" value="" id="desc">
+			</fieldset>
+			
             <div class="clear"></div>
             <fieldset class="fsubmit full-form">
             	<div id="ajax-message"></div>
@@ -100,7 +108,6 @@
 				<div class="clear"></div>
 				<div id="rss-lk"></div>
 			</fieldset>
-      
 		</form>
 	</div>
 </section>

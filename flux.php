@@ -50,9 +50,9 @@
 		$rssfeed = '<?xml version="1.0" encoding="UTF-8"?>';
 	   		$rssfeed .= '<rss version="2.0">';
 	    		$rssfeed .= '<channel>';
-	    			$rssfeed .= '<title>Flux personnalisé RSS Fusion</title>';
-	    			$rssfeed .= '<link>https://framagit.org/Erase/RSS-Fusion-demo</link>';
-					$rssfeed .= '<description>Flux généré avec RSS Fusion</description>';
+	    			$rssfeed .= '<title>'.($oConf->title && !empty($oConf->title) ? $oConf->title : 'Flux personnalisé RSS Fusion').'</title>';
+	    			$rssfeed .= '<link>'.($oConf->link && !empty($oConf->link) ? $oConf->link : 'https://framagit.org/Erase/RSS-Fusion-demo').'</link>';
+					$rssfeed .= '<description>'.($oConf->description && !empty($oConf->description) ? $oConf->description : 'Flux généré avec RSS Fusion').'</description>';
 
 	    if(count($_items)){
 	    	foreach ($_items as $item){

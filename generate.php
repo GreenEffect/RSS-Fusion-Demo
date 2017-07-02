@@ -70,12 +70,30 @@
   		$oFeeds = new FeedReader($_links);
 
   		if(!is_null($oFeeds->objParseFeed)){
+  			//~ Set <link> RSS
+  			$rss_link = ($_SERVER['SSL'] ? 'https://' : 'http://') . $_SERVER['HTTP_HOST'] . dirname($_SERVER['PHP_SELF']);
+
+  			//~ Set <title> RSS
+  			$rss_title = "";
+  			if(array_key_exists('titre', $_POST) && !empty($_POST['titre'])){
+  				$rss_title = htmlspecialchars($_POST['titre'], ENT_QUOTES, 	Config::get('characterSet'));
+  			}
+
+  			//~ Set <description> RSS
+  			$rss_description = "";
+  			if(array_key_exists('desc', $_POST) && !empty($_POST['desc'])){
+  				$rss_description = htmlspecialchars($_POST['desc'], ENT_QUOTES, 	Config::get('characterSet'));
+  			}
+
   			//~ Config is ok ! Storage
   			$conf_storage = json_encode(array(
-				'flux'       =>	$_links,
-				'where'      =>	\Config::get('where'),
-				'_starWords' =>	\Config::get('_starWords'),
-				'_badWords'  =>	\Config::get('_badWords')
+				'flux'       	=>	$_links,
+				'link'		 	=> 	$rss_link,
+				'title'		 	=>	$rss_title,
+				'description'	=> 	$rss_description,
+				'where'      	=>	\Config::get('where'),
+				'_starWords' 	=>	\Config::get('_starWords'),
+				'_badWords'  	=>	\Config::get('_badWords')
   			));
 
   			$conf_name = str_replace('.', '', uniqid(mt_rand(), true));
