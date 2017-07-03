@@ -103,8 +103,8 @@
 					<input type="text" name="desc" value="Flux généré avec RSS Fusion" id="desc">
 				</fieldset>
 				<fieldset class="full-form">
-					<label for="link">URL flux général</label>
-					<input type="text" name="link" value="<?php echo ($_SERVER['SSL'] ? 'https://' : 'http://') . $_SERVER['HTTP_HOST'] . dirname($_SERVER['PHP_SELF']);?>" id="link">
+					<label for="link">Base URL du flux général</label>
+					<input type="text" name="link" value="<?php echo ((isset($_SERVER['HTTPS']) && ($_SERVER['HTTPS'] === 'on' || $_SERVER['HTTPS'] === 1)) || $_SERVER['SSL'] ? 'https://' : 'http://') . $_SERVER['HTTP_HOST'] . dirname($_SERVER['PHP_SELF']);?>" id="link">
 				</fieldset>
 	            <div class="clear"></div>
 	            <fieldset class="fsubmit full-form">
@@ -127,7 +127,7 @@
 				&nbsp; &nbsp;| &nbsp; &nbsp; 
 				Sources disponibles sur <a href="https://framagit.org/Erase/RSS-Fusion-Demo" target="_blank" title="RSS-Fusion-Démo sur Framagit">Framagit</a>
 				&nbsp; &nbsp;| &nbsp; &nbsp; 
-				<span class="small">version 0.6.3</span>
+				<span class="small">version 0.6.3b</span>
 		</div>
 	</footer>
 </div>
