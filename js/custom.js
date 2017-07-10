@@ -6,6 +6,7 @@ $(document).ready(function(){
 		var isn = ($n.length ? true : false);
 
 		if( $('#flux').val() !== ''){
+			$('#ajax-message').hide().empty();
 			$this.attr('disabled', 'disabled');
 			$('html, body').scrollTo($rsslk, 'fast');
 			$rsslk.html("<span class='ajax-loader'></span><span class=''>Génération en cours</span>");
