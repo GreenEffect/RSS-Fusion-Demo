@@ -1,0 +1,42 @@
+{
+
+	"Fusion et filtre de flux RSS" : "Mix, filter and dedup RSS feeds!",
+	"Créer un flux personnalisé" : "Create your personal feed",
+	"URL des flux RSS à fusionner (un lien par ligne)" : "URLs of the existing source feeds, one per line",
+	"Options des items" : "Items options",
+	"Je désire" : "I want to",
+	"afficher" : "include",
+	"masquer" : "exclude",
+	"en effectuant ma recherche sur" : "items where the",
+	"le titre" : "title",
+	"la description" : "description",
+	"le titre et la description" : "title and description",
+	"les items contenant le(s) mot(s) clés (séparer chaque mot clé par une virgule) :" : "contain the word(s) (comma ',' separated words) :",
+	"Options du flux généré" : "Generated feed options",
+	"Titre du flux général" : "Generated feed title",
+	"Description du flux général" : "Generated feed description",
+	"Base URL du flux général" : "Generated feed site URL",
+	"Outil réalisé à partir de" : "Based on RSS-Fusion",
+	"Réalisé par" : "By",
+	"un développeur paysagiste" : "a gardener developer",
+	"sous licence BY-NC-SA 4.0" : "BY-NC-SA 4.0 licence.",
+	"Sources disponibles sur" : "Sources available at", 
+
+	"Flux personnalisé RSS Fusion" : "Custom feed RSS Fusion",
+	"Flux généré avec RSS Fusion" : "Feed generated with RSS Fusion",
+	"Générer !" : "Create!",
+
+	"Génération en cours":	"Generation in progress",
+	"La page cible est introuvable." : "Target page not found",
+	"Erreur serveur sur la page cible." : "Server error",
+	"Aucun retour serveur" : "No server response",
+	"Impossible de réaliser le traitement distant." : "Failed to perform remote processing.",
+	"Merci de renseigner au moins une URL de flux RSS" : "Thanks to add at least one feed",
+	"Une erreur est survenue" : "An error has occurred",
+	
+	"Problème lors de la vérification du token" : "Error while token verification",
+	"Problème de token" : "Token error",
+	"Voici le lien RSS relatif à votre configuration" : "Here is your generated Feed !",
+	"Une erreur est survenue lors de l'enregistrement de votre configuration" : "Error while saving your feed",
+	"Une erreur est survenue lors du chargement de flux RSS" : "Error while loading RSS feed"
+}

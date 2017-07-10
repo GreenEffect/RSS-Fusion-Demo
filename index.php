@@ -9,7 +9,7 @@
 	}
 ?>
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="<?php echo \Config::get('language');?>" dir="ltr">
 <head>
 	<title>RSS-Fusion - Démo</title>
 	<!--[if IE]><meta http-equiv="X-UA-Compatible" content="chrome=1"><![endif]-->
@@ -46,7 +46,7 @@
 		<div class="content">
 			<hgroup>
 				<h1>RSS-Fusion</h1>
-				<h2>Fusion et filtre de flux RSS</h2>
+				<h2 data-lng>Fusion et filtre de flux RSS</h2>
 			</hgroup>		
 			<div class="clear"></div>
 		</div>
@@ -57,14 +57,14 @@
 	<section id="xmlœ">
 		<div class="separator"> 
 			<div class="line"></div>
-			<h2>Créer un flux personnalisé</h2>
+			<h2 data-lng>Créer un flux personnalisé</h2>
 			<div class="line"></div>
 		</div>
 		<div class="clear"></div>
 		<div class="xml-form shadow" id="form">
 			<form id="xml_form" method="POST" action="" accept-charset="UTF-8">
 				<fieldset class="full-form">
-					<label for="flux">URL des flux RSS à fusionner (un lien par ligne)</label>
+					<label for="flux" data-lng>URL des flux RSS à fusionner (un lien par ligne)</label>
 					<textarea id="flux" name="flux"></textarea>
 				</fieldset>
 				
@@ -74,43 +74,43 @@
 				<div class="clear"></div>
 				
 	        	<fieldset id="question" class="full-form">
-	        		<h3>Options des items</h3>
-	        		<span>Je désire </span>
+	        		<h3 data-lng>Options des items</h3>
+	        		<span data-lng>Je désire</span>
 	            	<select name="filter" id="filter">
-						<option value="show">afficher</option>
-						<option value="hide">masquer</option>
+						<option value="show" data-lng>afficher</option>
+						<option value="hide" data-lng>masquer</option>
 					</select>
-					<span>en effectuant ma recherche sur</span>
+					<span data-lng>en effectuant ma recherche sur</span>
 					<select name="where" id="where">
-						<option value="title">le titre</option>
-						<option value="description">la description</option>
-						<option value="all">le titre et la description</option>
+						<option value="title" data-lng>le titre</option>
+						<option value="description" data-lng>la description</option>
+						<option value="all" data-lng>le titre et la description</option>
 					</select>
-					<span>les items contenant le(s) mot(s) clés (séparer chaque mot clé par une virgule) : </span>
+					<span data-lng>les items contenant le(s) mot(s) clés (séparer chaque mot clé par une virgule) :</span>
 					<input type="text" name="words" value="" id="words">
 				</fieldset>
 				<div class="clear"></div>
 	        	<div class="bottom-shadow"></div>
 				<div class="no-shadow hidden"></div>
 				<div class="clear"></div>
-				<h3>Options du flux généré</h3>
+				<h3 data-lng>Options du flux généré</h3>
 				<fieldset>
-					<label for="titre">Titre du flux général</label>
-					<input type="text" name="titre" value="Flux personnalisé RSS Fusion" id="titre">
+					<label for="titre" data-lng>Titre du flux général</label>
+					<input data-lng="value" type="text" name="titre" value="Flux personnalisé RSS Fusion" id="titre">
 				</fieldset>
 				<fieldset>
-					<label for="desc">Description du flux général</label>
-					<input type="text" name="desc" value="Flux généré avec RSS Fusion" id="desc">
+					<label for="desc" data-lng>Description du flux général</label>
+					<input data-lng="value" type="text" name="desc" value="Flux généré avec RSS Fusion" id="desc">
 				</fieldset>
 				<fieldset class="full-form">
-					<label for="link">Base URL du flux général</label>
+					<label for="link" data-lng>Base URL du flux général</label>
 					<input type="text" name="link" value="<?php echo ((isset($_SERVER['HTTPS']) && ($_SERVER['HTTPS'] === 'on' || $_SERVER['HTTPS'] === 1)) || $_SERVER['SSL'] ? 'https://' : 'http://') . $_SERVER['HTTP_HOST'] . dirname($_SERVER['PHP_SELF']);?>" id="link">
 				</fieldset>
 	            <div class="clear"></div>
 	            <fieldset class="fsubmit full-form">
 	            	<div id="ajax-message"></div>
 	            	<div class="clear"></div>
-					<input id="submit" type="button" class="btn btn-success btn-submit" value="Générer !">
+					<input data-lng="value" id="submit" type="button" class="btn btn-success btn-submit" value="Générer !">
 					<div class="clear"></div>
 					<div id="rss-lk"></div>
 				</fieldset>
@@ -121,11 +121,11 @@
 <div class="sectionblue">
 	<footer id="footer">
 		<div class="wrapper">
-				Outil réalisé à partir de <a href="https://framagit.org/Erase/RSS-Fusion" target="_blank" title="RSS-Fusion sur Framagit">RSS-Fusion</a>
+				<span data-lng>Outil réalisé à partir de</span> <a href="https://framagit.org/Erase/RSS-Fusion" target="_blank" title="RSS-Fusion sur Framagit">RSS-Fusion</a>
 				&nbsp; &nbsp;| &nbsp; &nbsp; 
-				Réalisé par <a href="http://www.green-effect.Fr" target="_blank" title="Green Effect">un développeur paysagiste</a> sous licence BY-NC-SA 4.0
+				<span data-lng>Réalisé par</span> <a href="http://www.green-effect.Fr" target="_blank" title="Green Effect" data-lng>un développeur paysagiste</a> <span data-lng>sous licence BY-NC-SA 4.0</span>
 				&nbsp; &nbsp;| &nbsp; &nbsp; 
-				Sources disponibles sur <a href="https://framagit.org/Erase/RSS-Fusion-Demo" target="_blank" title="RSS-Fusion-Démo sur Framagit">Framagit</a>
+				<span data-lng>Sources disponibles sur</span> <a href="https://framagit.org/Erase/RSS-Fusion-Demo" target="_blank" title="RSS-Fusion-Démo sur Framagit">Framagit</a>
 				&nbsp; &nbsp;| &nbsp; &nbsp; 
 				<span class="small">version 0.6.3b</span>
 		</div>

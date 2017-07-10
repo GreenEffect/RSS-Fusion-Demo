@@ -67,6 +67,10 @@ section:after, header:after {
 .sectionteal {background:#30c3a6;}
 .sectionteal h3, .sectionteal h3 a, .sectionteal h2, .sectionteal h1, .sectionteal p { color:#fff; }
 
+[data-lng]{
+  opacity: 0;
+  visibility: hidden;  
+}
 .ajax-loader{
   width: 64px;
   height: 64px;

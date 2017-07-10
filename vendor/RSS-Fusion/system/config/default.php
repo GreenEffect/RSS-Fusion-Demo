@@ -18,6 +18,7 @@
 $GLOBALS['TL_CONFIG']['characterSet']   = 'utf-8';
 $GLOBALS['TL_CONFIG']['displayErrors']  = false;
 $GLOBALS['TL_CONFIG']['logErrors']      = false;
+$GLOBALS['TL_CONFIG']['language']      	= 'en';		//~ (fr || en)
 
 
 

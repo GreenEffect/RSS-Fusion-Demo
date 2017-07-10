@@ -1,0 +1,42 @@
+{
+
+	"Fusion et filtre de flux RSS" : "Fusion et filtre de flux RSS",
+	"Créer un flux personnalisé" : "Créer un flux personnalisé",
+	"URL des flux RSS à fusionner (un lien par ligne)" : "URL des flux RSS à fusionner (un lien par ligne)",
+	"Options des items" : "Options des items",
+	"Je désire" : "Je désire",
+	"afficher" : "afficher",
+	"masquer" : "masquer",
+	"en effectuant ma recherche sur" : "en effectuant ma recherche sur",
+	"le titre" : "le titre",
+	"la description" : "la description",
+	"le titre et la description" : "le titre et la description",
+	"les items contenant le(s) mot(s) clés (séparer chaque mot clé par une virgule) :" : "les items contenant le(s) mot(s) clés (séparer chaque mot clé par une virgule) :",
+	"Options du flux généré" : "Options du flux généré",
+	"Titre du flux général" : "Titre du flux général",
+	"Description du flux général" : "Description du flux général",
+	"Base URL du flux général" : "Base URL du flux général",
+	"Outil réalisé à partir de" : "Outil réalisé à partir de",
+	"Réalisé par" : "Réalisé par",
+	"un développeur paysagiste" : "un développeur paysagiste",
+	"sous licence BY-NC-SA 4.0" : "sous licence BY-NC-SA 4.0",
+	"Sources disponibles sur" : "Sources disponibles sur", 
+
+	"Flux personnalisé RSS Fusion" : "Flux personnalisé RSS Fusion",
+	"Flux généré avec RSS Fusion" : "Flux généré avec RSS Fusion",
+	"Générer !" : "Générer !",
+
+	"Génération en cours":	"Génération en cours",
+	"La page cible est introuvable." : "La page cible est introuvable.",
+	"Erreur serveur sur la page cible." : "Erreur serveur sur la page cible.",
+	"Aucun retour serveur" : "Aucun retour serveur",
+	"Impossible de réaliser le traitement distant." : "Impossible de réaliser le traitement distant.",
+	"Merci de renseigner au moins une URL de flux RSS" : "Merci de renseigner au moins une URL de flux RSS",
+	"Une erreur est survenue" : "Une erreur est survenue",
+	
+	"Problème lors de la vérification du token" : "Problème lors de la vérification du token",
+	"Problème de token" : "Problème de token",
+	"Voici le lien RSS relatif à votre configuration" : "Voici le lien RSS relatif à votre configuration",
+	"Une erreur est survenue lors de l'enregistrement de votre configuration" : "Une erreur est survenue lors de l'enregistrement de votre configuration",
+	"Une erreur est survenue lors du chargement de flux RSS" : "Une erreur est survenue lors du chargement de flux RSS"
+}
