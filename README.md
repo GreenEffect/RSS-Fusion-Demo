@@ -1,6 +1,21 @@
-RSS-Fusion-Démo (version 0.6.3b)
+RSS-Fusion-Démo (version 0.6.4)
 ----------
 **Exemple d'utilisation de [RSS-Fusion]** à travers un outil permettant de fusionner plusieurs flux RSS/ATOM afin de n'en former qu'un seul, lui même filtré par un ensemble de mots clés conditionnant l'affichage ou non des items.
+
+En vrac : 
+ * Fusion de flux RSS multiples
+ * Sans base de données
+ * Script auto hébergeable facilement
+ * Gestion des flux RSS/ATOM
+ * Génération flux global
+ * Surcharge de personnalisation
+ * Système de mise en cache des flux
+ * Données triées par date/heure décroissante
+ * Possibilité de spécifier des mots clés (pour mettre en avant ou mettre de côté des items)
+ * Suppression automatique des fichiers de configuration non consultés depuis plus de 30 jours
+ * Gestion de token
+ * Support multilingue
+
 
 Démo en ligne
 ----------
@@ -16,6 +31,18 @@ $ git clone https://git.framasoft.org/Erase/RSS-Fusion-Demo.git
 ou [télécharger l'archive zip]
  * Vérifier/assigner les droits en écriture au sein du répertoire `/c`
  * Voir le fichier `README.md` de [RSS-Fusion] le paramétrage du module, contenu dans le répertoire `/vendor/RSS-Fusion`
+
+
+Ajouter une langue
+-------
+ Suivant le format des fichiers déjà présents dans le répertoire `/lang`, ajoutez un fichier `[lang].json` (en remplaçant `[lang]` par celle de votre choix) et effectuez la traduction. Ce fichier se présente sous un format JSON suivant le principe suivant : `[cle] : [traduction]`. Ainsi, les clés ne doivent pas être changées, seule la partie traduction est à modifier. 
+
+ Enfin, ajouter la ligne suivante en fin du fichier `/vendor/RSS-Fusion/system/config/localconfig.php` : 
+
+ ```
+ 	$GLOBALS['TL_CONFIG']['language'] = "[lang]"; //~ Où "[lang]" correspond au nom du fichier précédement crée
+ ```
+
 
 
 Licence

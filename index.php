@@ -127,7 +127,7 @@
 				&nbsp; &nbsp;| &nbsp; &nbsp; 
 				<span data-lng>Sources disponibles sur</span> <a href="https://framagit.org/Erase/RSS-Fusion-Demo" target="_blank" title="RSS-Fusion-Démo sur Framagit">Framagit</a>
 				&nbsp; &nbsp;| &nbsp; &nbsp; 
-				<span class="small">version 0.6.3b</span>
+				<span class="small">version 0.6.4</span>
 		</div>
 	</footer>
 </div>
