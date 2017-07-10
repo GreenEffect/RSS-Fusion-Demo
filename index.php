@@ -80,14 +80,14 @@
 						<option value="show">afficher</option>
 						<option value="hide">masquer</option>
 					</select>
-					<span>les items contenant le(s) mot(s) clés (séparer chaque mot clé par une virgule) : </span>
-					<input type="text" name="words" value="" id="words">
 					<span>en effectuant ma recherche sur</span>
 					<select name="where" id="where">
 						<option value="title">le titre</option>
 						<option value="description">la description</option>
 						<option value="all">le titre et la description</option>
 					</select>
+					<span>les items contenant le(s) mot(s) clés (séparer chaque mot clé par une virgule) : </span>
+					<input type="text" name="words" value="" id="words">
 				</fieldset>
 				<div class="clear"></div>
 	        	<div class="bottom-shadow"></div>
