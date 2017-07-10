@@ -39,7 +39,7 @@ Ajouter une langue
 
  Enfin, ajouter la ligne suivante en fin du fichier `/vendor/RSS-Fusion/system/config/localconfig.php` : 
 
- ```
+ ```php
  	$GLOBALS['TL_CONFIG']['language'] = "[lang]"; //~ Où "[lang]" correspond au nom du fichier précédement crée
  ```
 
