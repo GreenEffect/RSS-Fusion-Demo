@@ -36,7 +36,7 @@
 	
 	"Problème lors de la vérification du token" : "Error while token verification",
 	"Problème de token" : "Token error",
-	"Voici le lien RSS relatif à votre configuration" : "Here is your generated Feed !",
+	"Voici le lien RSS relatif à votre configuration" : "Here is your generated Feed!",
 	"Une erreur est survenue lors de l'enregistrement de votre configuration" : "Error while saving your feed",
 	"Une erreur est survenue lors du chargement de flux RSS" : "Error while loading RSS feed"
 }
