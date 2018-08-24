@@ -17,8 +17,7 @@
 
 $GLOBALS['TL_CONFIG']['characterSet']   = 'utf-8';
 $GLOBALS['TL_CONFIG']['displayErrors']  = false;
-$GLOBALS['TL_CONFIG']['logErrors']      = false;
-$GLOBALS['TL_CONFIG']['language']      	= 'fr';		//~ (fr || en)
+$GLOBALS['TL_CONFIG']['logErrors']      = true;
 
 
 
@@ -62,4 +61,29 @@ $GLOBALS['TL_CONFIG']['RssReaderReferer']   	= "RSS-Fusion with SimplePie";
  */
 $GLOBALS['TL_CONFIG']['_starWords'] = array();
 $GLOBALS['TL_CONFIG']['_badWords'] 	= array();
-$GLOBALS['TL_CONFIG']['where'] 		= 'all';		//~ (title | description | all)
+$GLOBALS['TL_CONFIG']['where'] 		= 'all';		//~ (title, description, link, all)
+
+//*
+//	Search in title only
+//	$GLOBALS['TL_CONFIG']['where'] 		= 'title';
+//*
+
+//*
+//	Search in description only
+//	$GLOBALS['TL_CONFIG']['where'] 		= ' description';
+//*
+
+//*
+//	Search in url only
+//	$GLOBALS['TL_CONFIG']['where'] 		= 'link';
+//*
+
+//*
+//	Search in multiple content, separate with "|"
+//	$GLOBALS['TL_CONFIG']['where'] 		= 'title|description';
+//*
+
+//*
+//	Search in all content
+//	$GLOBALS['TL_CONFIG']['where'] 		= 'all';
+//*

@@ -14,8 +14,12 @@
   ini_set('display_errors', (Config::get('displayErrors') ? 1 : 0));
   error_reporting((Config::get('displayErrors') || Config::get('logErrors')) ? 1 : 0);
 
-  /*
-    $_links = array(
+  
+    /*
+    ** For example
+     */
+    
+  /*  $_links = array(
       "http://www.lemonde.fr/rss/une.xml", 
       "https://rss.framasoft.org/"
     );
@@ -24,7 +28,7 @@
 
     
     echo "<pre>";
-    var_dump($feeds->objParseFeed->items)
-  */
+    var_dump($feeds->objParseFeed->items)*/
+  
   
 ?>

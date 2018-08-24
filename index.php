@@ -63,36 +63,56 @@
 		<div class="clear"></div>
 		<div class="xml-form shadow" id="form">
 			<form id="xml_form" method="POST" action="" accept-charset="UTF-8">
-				<fieldset class="full-form">
-					<label for="flux" data-lng>URL des flux RSS à fusionner (un lien par ligne)</label>
-					<textarea id="flux" name="flux"></textarea>
-				</fieldset>
+			
+			
+				<div style="background-color:#ddd;">
+					<fieldset class="full-form">
+						<div class="container-feeds">
+							<div class="bloc mcw-bloc">
+								
+								<span data-lng>Pour le flux :</span>
+								<input class="mcw mcw-text" type="text" name="flux[]" placeholder="URL">
+
+								<br><br>
+								
+								<span data-lng class="small">je désire :</span>
+								<select class="mcw mcw-select" name="filter[]">
+									<option value="show" data-lng>afficher</option>
+									<option value="hide" data-lng>masquer</option>
+								</select>
+
+								
+
+								<span data-lng class="small">en effectuant ma recherche sur</span>
+								<select class="mcw mcw-select" name="where[]">
+									<option value="title" data-lng>le titre</option>
+									<option value="description" data-lng>la description</option>
+									<option value="link" data-lng>le lien</option>
+									<option value="title|description" data-lng>le titre et la description</option>
+									<option value="title|link" data-lng>le titre et le lien</option>
+									<option value="link|description" data-lng>le lien et la description</option>
+									<option value="all" data-lng>tous les éléments</option>
+								</select>
+
+								<br><br>
+
+								<span data-lng>les items contenant le(s) mot(s) clés (séparer chaque mot clé par une virgule) :</span>
+								<br><input class="mcw mcw-text" type="text" name="words[]" value="">
 				
-	            <div class="clear"></div>
-	        	<div class="bottom-shadow"></div>
-				<div class="no-shadow hidden"></div>
-				<div class="clear"></div>
-				
-	        	<fieldset id="question" class="full-form">
-	        		<h3 data-lng>Options des items</h3>
-	        		<span data-lng>Je désire</span>
-	            	<select name="filter" id="filter">
-						<option value="show" data-lng>afficher</option>
-						<option value="hide" data-lng>masquer</option>
-					</select>
-					<span data-lng>en effectuant ma recherche sur</span>
-					<select name="where" id="where">
-						<option value="title" data-lng>le titre</option>
-						<option value="description" data-lng>la description</option>
-						<option value="all" data-lng>le titre et la description</option>
-					</select>
-					<span data-lng>les items contenant le(s) mot(s) clés (séparer chaque mot clé par une virgule) :</span>
-					<input type="text" name="words" value="" id="words">
-				</fieldset>
-				<div class="clear"></div>
-	        	<div class="bottom-shadow"></div>
-				<div class="no-shadow hidden"></div>
-				<div class="clear"></div>
+								<span class="mcw mcw-buttons buttons">
+									<a class="mcw mcw-a add_field" href="#">Add</a>      
+								</span>
+								<div class="clear"></div>
+								<div class="bottom-shadow"></div>
+								<div class="no-shadow hidden"></div>
+								<div class="clear"></div>   
+							</div>
+							
+						</div>
+					</fieldset>
+				</div>
+			
+		
 				<h3 data-lng>Options du flux généré</h3>
 				<fieldset>
 					<label for="titre" data-lng>Titre du flux général</label>
@@ -127,7 +147,7 @@
 				&nbsp; &nbsp;| &nbsp; &nbsp; 
 				<span data-lng>Sources disponibles sur</span> <a href="https://framagit.org/Erase/RSS-Fusion-Demo" target="_blank" title="RSS-Fusion-Démo sur Framagit">Framagit</a>
 				&nbsp; &nbsp;| &nbsp; &nbsp; 
-				<span class="small">version 0.6.4</span>
+				<span class="small">version 0.7.0b</span>
 		</div>
 	</footer>
 </div>
@@ -140,5 +160,6 @@
 		</script>
 	<?php endif;?>
 	<script src="js/custom.js" type="text/javascript"></script>
+	<script src="js/multicolumns.js" type="text/javascript"></script>
 </body>
 </html>

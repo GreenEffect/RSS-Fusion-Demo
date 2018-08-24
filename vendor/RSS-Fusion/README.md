@@ -8,9 +8,13 @@ RSS-Fusion
  * Surcharge de personnalisation
 
 
+Démo et exemple d'utilisation
+----------
+Un **[exemple d'utilisation en ligne]** est parfois disponible, selon la sucharge du serveur en mousse qui l'héberge. Les sources de cet exemple sont disponibles **[par ici].**
+
 Par défaut
 ----------
- * Système de mise en cache des flux (durée par défaut = 1h)
+ * Système de mise en cache des flux (durée = 1h)
  * Données triées par date/heure décroissante
  * Possibilité de spécifier des mots clés ("star and bad words")
 
@@ -29,8 +33,8 @@ $ git clone https://git.framasoft.org/Erase/RSS-Fusion.git
 ```
 ou en [téléchargeant l'archive zip]
 
-Vérifier/assigner les droits en écriture au sein du répertoire :
- * `/data`
+~~Vérifier/assigner les droits en écriture au sein du répertoire :~~
+ * ~~`/data`~~
 
 
 
@@ -84,3 +88,5 @@ Auteur
    [SimplePie]: <http://simplepie.org/>
    [Creative Commons BY-NC-SA 4.0]: <http://creativecommons.org/licenses/by-nc-sa/4.0/>
    [Un simple développeur paysagiste]: <http://www.green-effect.fr>
+   [exemple d'utilisation en ligne]: <http://rss-fusion.green-effect.fr/>
+   [par ici]: <https://framagit.org/Erase/RSS-Fusion-Demo>

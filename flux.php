@@ -18,33 +18,66 @@
 	$oConf = json_decode(file_get_contents($conf));
 
 	if($oConf && gettype($oConf) == 'object'){
-		$_links = $oConf->flux;
-
-		//~ Set config
-		\Config::set('where', $oConf->where);
-		\Config::set('_starWords', $oConf->_starWords);
-		\Config::set('_badWords', $oConf->_badWords);
+		$_links = array();
+		$_items = array();
+		$_c     = array();
 
 		//~ Load feeds
-		$oFeeds = new FeedReader($_links);
+		foreach($oConf->flux as $link){
+			//array_push($_links, $link['flux']);
 		
-		if(!is_null($oFeeds->objParseFeed)){
-			$_items = array();
-			$_c     = array();
+			$oFeeds = new FeedReader(array($link->flux));
+			if(!is_null($oFeeds->objParseFeed)){
+				foreach($oFeeds->objParseFeed->items as $item){
+					if(!empty($item['link']) && !in_array($item['link'], $_c)){
+						//~ Prevent duplicate item by link
+						array_push($_c, $item['link']);
+						
+						//~ Where
+						$_cible = explode('|', $link->where);
 
-  			foreach($oFeeds->objParseFeed->items as $item){
-  				if(!empty($item['link']) && !in_array($item['link'], $_c)){
-  					//~ Delete duplicate item by link
-  					array_push($_c, $item['link']);
+						if(count($_cible) > 1){
+							$merge_str = "";
+							foreach ($_cible as $cible) {
+								$merge_str .= " ".strtolower($item[$cible]);
+							}
+						}else{
+							if($_cible[0] && $_cible[0] != 'all'){
+								$merge_str = strtolower($item[$_cible[0]]);
+							}else{
+								$merge_str = strtolower($item['title']." ".$item['description']." ".$item['link']);
+							}
+						}
+						
 
-  					//~ Keywords filter
-  					if((count(Config::get('_starWords')) && $item['show'] == 'star') 
-  						OR (!count(Config::get('_starWords')) && $item['show'] == 'show')){
-  						array_push($_items, $item);
-  					}
-  				}
-  			}
+						$_words = explode(',', $link->words);
+						if(count($_words) && $link->words != ""){
+							$oIsIn = $oFeeds->isInStr($merge_str, $_words);
+							
+							if($link->filter == 'show' && $oIsIn){
+								//~ add
+								array_push($_items, $item);
+							}elseif($link->filter == 'hide' && !$oIsIn){
+								//~ add
+								array_push($_items, $item);
+							}	
+						}else{
+				
+							//~ No "keywords", show all
+							array_push($_items, $item);
+						}
+					}
+				}
+			}
 		}
+		
+		//~ Sort by pubdate
+		$pub = array();
+		foreach ($_items as $key => $row)
+		{
+			$pub[$key] = $row['pubdate'];
+		}
+		array_multisort($pub, SORT_DESC, $_items);
 
 		//~ Generate RSS
 		$rssfeed = '<?xml version="1.0" encoding="UTF-8"?>';
@@ -65,8 +98,6 @@
 		    		$rssfeed .= '<enclosure url="'.$item['enclosure'].'" />';
 
 		    		$rssfeed .= '<permalink>'.$item['permalink'].'</permalink>';
-		    		$rssfeed .= '<show>'.$item['show'].'</show>';
-		    		$rssfeed .= '<base>'.$item['base'].'</base>';
 	    		$rssfeed .= '</item>';
 	    	}
 	    }

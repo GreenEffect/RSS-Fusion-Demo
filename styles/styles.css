@@ -670,6 +670,62 @@ section article a {
   padding:20px 0;
 }
 
+
+.xml-form .mcw{
+  
+}
+
+.xml-form .mcw-bloc{
+  width:auto;
+  text-align: left;
+  background:#efefef;
+  padding:20px;
+}
+
+.xml-form .mcw-text{
+ 
+}
+
+.xml-form .mcw-select{
+  width:auto;
+  padding-right: 20px;
+}
+
+.xml-form .mcw-a{
+  
+}
+
+.xml-form .mcw-buttons{
+  text-align:right;
+}
+
+.xml-form .mcw-buttons a{
+  display: inline-block;
+  background:#E84F40;
+  width:50px;
+  color:#323232;
+  text-align: center;
+  padding:10px 15px;
+  text-decoration: none;
+  opacity: 0.7;
+  border-radius: 10px;
+}
+
+.xml-form .mcw-buttons a:hover{
+  opacity: 1;
+}
+
+.xml-form .mcw-buttons a:first-child{
+  background:#58D68D;
+}
+
+.xml-form span.small{
+  display: inline-block;
+  width: auto;
+  padding: 0 10px 0 5px;
+}
+
+
 @media screen and (max-width: 1280px) {
     header{
            -moz-background-size: cover;           /* Gecko 1.9.2 (Firefox 3.6) */

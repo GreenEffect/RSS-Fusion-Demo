@@ -105,12 +105,19 @@ class FeedReader
 			
 			// Where
 			$where = \Config::get('where');
-			if(!is_null($where) &&  $where == 'title'){
-				$merge_str = strtolower($items[$i]['title']);
-			}elseif(!is_null($where) &&  $where == 'description'){
-				$merge_str = strtolower($items[$i]['description']);
+			$_cible = explode('|', \Config::get('where'));
+
+			if(count($_cible) > 1){
+				$merge_str = "";
+				foreach ($_cible as $cible) {
+					$merge_str .= " ".strtolower($items[$i][$cible]);
+				}
 			}else{
-				$merge_str = strtolower($items[$i]['title']." ".$items[$i]['description']);
+				if($_cible[0] && $_cible[0] != 'all'){
+					$merge_str = strtolower($items[$i][$_cible[0]]);
+				}else{
+					$merge_str = strtolower($items[$i]['title']." ".$items[$i]['description']." ".$items[$i]['link']);
+				}
 			}
 
 			// Bad and star words
